@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/sundalamoonron-ux/one-line-2027-bitcoin-ai/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f)
 [![reward](https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/sundalamoonron-ux/one-line-2027-bitcoin-ai/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f)
 
-One bold, checkable 2027 prediction: AI agents push Bitcoin past $200,000 — then one bad prompt crashes it 30% in a day, and no human takes the blame. Written from the December 2026 crash (BTC $43,745, -9.19% in 24h): the agents do the buying that lifts Bitcoin, and the same agents cause the crash.
+One bold, checkable 2027 prediction: by June 2027, the largest AI training run ever is paid for entirely in Bitcoin — 10,000 GPUs, one invoice, zero dollars. Not a price target: the payment itself is the call, and a training run either was or was not paid in Bitcoin.
 
 ## Run it
 
